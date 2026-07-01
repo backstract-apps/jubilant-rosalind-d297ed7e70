@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: jubilant-rosalind-d297ed7e70-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: jubilant-rosalind-d297ed7e70
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
